@@ -1,0 +1,3 @@
+Ahmet Yılmaz: 60,70,80
+Mehmet Yılmaz: 90,70,80
+Deniz Efe: 60,80,90
