@@ -267,6 +267,14 @@
         "documentation": {}
     },
     {
+        "label": "BeautifulSoup",
+        "importPath": "bs4",
+        "description": "bs4",
+        "isExtraImport": true,
+        "detail": "bs4",
+        "documentation": {}
+    },
+    {
         "label": "Person",
         "kind": 6,
         "importPath": "class",
@@ -2415,6 +2423,177 @@
         "description": "uygulama9",
         "peekOfCode": "ogrenciler:Ogrenci = {}\ndef ortalamaHesapla(yazili1: float, yazili2: float, sozlu: float) -> float:\n    ortalama = (yazili1+yazili2+sozlu)/3\n    return ortalama\ndef notBilgisiGoster(ortalama:float) -> str:\n    if(ortalama<=24):\n        return \"0\"\n    elif(ortalama>=25 and ortalama<=44):\n        return \"1\"\n    elif(ortalama>=45 and ortalama<=54):",
         "detail": "uygulama9",
+        "documentation": {}
+    },
+    {
+        "label": "html_doc",
+        "kind": 5,
+        "importPath": "_beautifulsoup",
+        "description": "_beautifulsoup",
+        "peekOfCode": "html_doc = \"\"\"\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>İlk Web Sayfam</title>\n</head>\n<body>\n    <h1 id=\"header\"> Python Kursu </h1>",
+        "detail": "_beautifulsoup",
+        "documentation": {}
+    },
+    {
+        "label": "soup",
+        "kind": 5,
+        "importPath": "_beautifulsoup",
+        "description": "_beautifulsoup",
+        "peekOfCode": "soup = BeautifulSoup(markup=html_doc,features=\"html.parser\")\n# prettify fonksiyonu ile bize bir doküman karışık olarak verilse bile düzeltilmiş veya gruplanmış olarak gelir. Şöyle düşünelim verilen kod parçasında hangi etiket grubu hangi etiket grubunun içerisinde anlaşılamayacak bir vaziyette yazılmış olsa bile verilen kod parçasını düzelterek verir. Kendiniz çalıştırırsanız ne demek istediğimi daha iyi anlarsınız.\nresult = soup.prettify()\n# Aşağıdaki işlemde belirtilen etiket, verilen dokümanda ilk nerede geçtiyse o kısmı verir. Bunu soup.find(\"title\") fonksiyonu ile de verebiliriz. Bu arada etiketin içerisinde başka etiketler de varsa onları da gösterir.\nresult = soup.title\nresult = soup.head\nresult = soup.body\n# Aşağıdaki işlemde ise doküman içerisindeki title etiketinin ismi olan title'ı verir. Sadece etiketin ismini verir içeriği vermez.\nresult = soup.title.name\n# Aşağıdaki şekilde ise doküman içerisindeki ilgili etiketin içeriğini alırız. (İlk Web Sayfam)",
+        "detail": "_beautifulsoup",
+        "documentation": {}
+    },
+    {
+        "label": "result",
+        "kind": 5,
+        "importPath": "_beautifulsoup",
+        "description": "_beautifulsoup",
+        "peekOfCode": "result = soup.prettify()\n# Aşağıdaki işlemde belirtilen etiket, verilen dokümanda ilk nerede geçtiyse o kısmı verir. Bunu soup.find(\"title\") fonksiyonu ile de verebiliriz. Bu arada etiketin içerisinde başka etiketler de varsa onları da gösterir.\nresult = soup.title\nresult = soup.head\nresult = soup.body\n# Aşağıdaki işlemde ise doküman içerisindeki title etiketinin ismi olan title'ı verir. Sadece etiketin ismini verir içeriği vermez.\nresult = soup.title.name\n# Aşağıdaki şekilde ise doküman içerisindeki ilgili etiketin içeriğini alırız. (İlk Web Sayfam)\nresult = soup.title.string\nresult = soup.h1.string",
+        "detail": "_beautifulsoup",
+        "documentation": {}
+    },
+    {
+        "label": "result",
+        "kind": 5,
+        "importPath": "_beautifulsoup",
+        "description": "_beautifulsoup",
+        "peekOfCode": "result = soup.title\nresult = soup.head\nresult = soup.body\n# Aşağıdaki işlemde ise doküman içerisindeki title etiketinin ismi olan title'ı verir. Sadece etiketin ismini verir içeriği vermez.\nresult = soup.title.name\n# Aşağıdaki şekilde ise doküman içerisindeki ilgili etiketin içeriğini alırız. (İlk Web Sayfam)\nresult = soup.title.string\nresult = soup.h1.string\n# Aşağıdaki işlemde find_all fonksiyonu belirttiğimiz etikete sahip tüm kısımları bize bir dizi olarak verir ve bu dizinin istediğimiz index'ini belirterek ilgili etikete sahip istediğimiz sıradaki kısma ulaşabiliriz.\nresult = soup.find_all(\"h2\")",
+        "detail": "_beautifulsoup",
+        "documentation": {}
+    },
+    {
+        "label": "result",
+        "kind": 5,
+        "importPath": "_beautifulsoup",
+        "description": "_beautifulsoup",
+        "peekOfCode": "result = soup.head\nresult = soup.body\n# Aşağıdaki işlemde ise doküman içerisindeki title etiketinin ismi olan title'ı verir. Sadece etiketin ismini verir içeriği vermez.\nresult = soup.title.name\n# Aşağıdaki şekilde ise doküman içerisindeki ilgili etiketin içeriğini alırız. (İlk Web Sayfam)\nresult = soup.title.string\nresult = soup.h1.string\n# Aşağıdaki işlemde find_all fonksiyonu belirttiğimiz etikete sahip tüm kısımları bize bir dizi olarak verir ve bu dizinin istediğimiz index'ini belirterek ilgili etikete sahip istediğimiz sıradaki kısma ulaşabiliriz.\nresult = soup.find_all(\"h2\")\nresult = soup.find_all(\"h2\")[0]",
+        "detail": "_beautifulsoup",
+        "documentation": {}
+    },
+    {
+        "label": "result",
+        "kind": 5,
+        "importPath": "_beautifulsoup",
+        "description": "_beautifulsoup",
+        "peekOfCode": "result = soup.body\n# Aşağıdaki işlemde ise doküman içerisindeki title etiketinin ismi olan title'ı verir. Sadece etiketin ismini verir içeriği vermez.\nresult = soup.title.name\n# Aşağıdaki şekilde ise doküman içerisindeki ilgili etiketin içeriğini alırız. (İlk Web Sayfam)\nresult = soup.title.string\nresult = soup.h1.string\n# Aşağıdaki işlemde find_all fonksiyonu belirttiğimiz etikete sahip tüm kısımları bize bir dizi olarak verir ve bu dizinin istediğimiz index'ini belirterek ilgili etikete sahip istediğimiz sıradaki kısma ulaşabiliriz.\nresult = soup.find_all(\"h2\")\nresult = soup.find_all(\"h2\")[0]\nresult = soup.find_all(\"h2\")[0].string",
+        "detail": "_beautifulsoup",
+        "documentation": {}
+    },
+    {
+        "label": "result",
+        "kind": 5,
+        "importPath": "_beautifulsoup",
+        "description": "_beautifulsoup",
+        "peekOfCode": "result = soup.title.name\n# Aşağıdaki şekilde ise doküman içerisindeki ilgili etiketin içeriğini alırız. (İlk Web Sayfam)\nresult = soup.title.string\nresult = soup.h1.string\n# Aşağıdaki işlemde find_all fonksiyonu belirttiğimiz etikete sahip tüm kısımları bize bir dizi olarak verir ve bu dizinin istediğimiz index'ini belirterek ilgili etikete sahip istediğimiz sıradaki kısma ulaşabiliriz.\nresult = soup.find_all(\"h2\")\nresult = soup.find_all(\"h2\")[0]\nresult = soup.find_all(\"h2\")[0].string\nresult = soup.find_all(\"h2\")[1].string\n# Bu şekilde iç içe de kullanılabilir.",
+        "detail": "_beautifulsoup",
+        "documentation": {}
+    },
+    {
+        "label": "result",
+        "kind": 5,
+        "importPath": "_beautifulsoup",
+        "description": "_beautifulsoup",
+        "peekOfCode": "result = soup.title.string\nresult = soup.h1.string\n# Aşağıdaki işlemde find_all fonksiyonu belirttiğimiz etikete sahip tüm kısımları bize bir dizi olarak verir ve bu dizinin istediğimiz index'ini belirterek ilgili etikete sahip istediğimiz sıradaki kısma ulaşabiliriz.\nresult = soup.find_all(\"h2\")\nresult = soup.find_all(\"h2\")[0]\nresult = soup.find_all(\"h2\")[0].string\nresult = soup.find_all(\"h2\")[1].string\n# Bu şekilde iç içe de kullanılabilir.\nresult = soup.find_all(\"div\")[1].ul.find_all(\"li\")[2].string\n# findChildren fonksiyonu ile bütün alt etiketler listelenir. Dıştan içe doğru. ([<h2> Programlama </h2>, <ul> <li> Menü 1 </li><li> Menü 2 </li><li> Menü 3 </li></ul>, <li> Menü 1 </li>, <li> Menü 2 </li>, <li> Menü 3 </li>]) !!!!!!!!!!!!! NOT: findChildren metodu artık kullanılmıyor(deprecated) onun yerine find_all metodu kullanılıyor. Fakat findChildren metodunu kullanmaya çalışırsanız sistem find_all metodunu kendi içerisinde çalıştıracaktır.",
+        "detail": "_beautifulsoup",
+        "documentation": {}
+    },
+    {
+        "label": "result",
+        "kind": 5,
+        "importPath": "_beautifulsoup",
+        "description": "_beautifulsoup",
+        "peekOfCode": "result = soup.h1.string\n# Aşağıdaki işlemde find_all fonksiyonu belirttiğimiz etikete sahip tüm kısımları bize bir dizi olarak verir ve bu dizinin istediğimiz index'ini belirterek ilgili etikete sahip istediğimiz sıradaki kısma ulaşabiliriz.\nresult = soup.find_all(\"h2\")\nresult = soup.find_all(\"h2\")[0]\nresult = soup.find_all(\"h2\")[0].string\nresult = soup.find_all(\"h2\")[1].string\n# Bu şekilde iç içe de kullanılabilir.\nresult = soup.find_all(\"div\")[1].ul.find_all(\"li\")[2].string\n# findChildren fonksiyonu ile bütün alt etiketler listelenir. Dıştan içe doğru. ([<h2> Programlama </h2>, <ul> <li> Menü 1 </li><li> Menü 2 </li><li> Menü 3 </li></ul>, <li> Menü 1 </li>, <li> Menü 2 </li>, <li> Menü 3 </li>]) !!!!!!!!!!!!! NOT: findChildren metodu artık kullanılmıyor(deprecated) onun yerine find_all metodu kullanılıyor. Fakat findChildren metodunu kullanmaya çalışırsanız sistem find_all metodunu kendi içerisinde çalıştıracaktır.\nresult = soup.div.find_all()",
+        "detail": "_beautifulsoup",
+        "documentation": {}
+    },
+    {
+        "label": "result",
+        "kind": 5,
+        "importPath": "_beautifulsoup",
+        "description": "_beautifulsoup",
+        "peekOfCode": "result = soup.find_all(\"h2\")\nresult = soup.find_all(\"h2\")[0]\nresult = soup.find_all(\"h2\")[0].string\nresult = soup.find_all(\"h2\")[1].string\n# Bu şekilde iç içe de kullanılabilir.\nresult = soup.find_all(\"div\")[1].ul.find_all(\"li\")[2].string\n# findChildren fonksiyonu ile bütün alt etiketler listelenir. Dıştan içe doğru. ([<h2> Programlama </h2>, <ul> <li> Menü 1 </li><li> Menü 2 </li><li> Menü 3 </li></ul>, <li> Menü 1 </li>, <li> Menü 2 </li>, <li> Menü 3 </li>]) !!!!!!!!!!!!! NOT: findChildren metodu artık kullanılmıyor(deprecated) onun yerine find_all metodu kullanılıyor. Fakat findChildren metodunu kullanmaya çalışırsanız sistem find_all metodunu kendi içerisinde çalıştıracaktır.\nresult = soup.div.find_all()\n# find_next_sibling fonksiyonu ile ilgili etiketin bulunduğu kademede bir sonraki etiketi bulur. Kardeş etiketi de diyebiliriz.\nresult = soup.div.find_next_sibling()",
+        "detail": "_beautifulsoup",
+        "documentation": {}
+    },
+    {
+        "label": "result",
+        "kind": 5,
+        "importPath": "_beautifulsoup",
+        "description": "_beautifulsoup",
+        "peekOfCode": "result = soup.find_all(\"h2\")[0]\nresult = soup.find_all(\"h2\")[0].string\nresult = soup.find_all(\"h2\")[1].string\n# Bu şekilde iç içe de kullanılabilir.\nresult = soup.find_all(\"div\")[1].ul.find_all(\"li\")[2].string\n# findChildren fonksiyonu ile bütün alt etiketler listelenir. Dıştan içe doğru. ([<h2> Programlama </h2>, <ul> <li> Menü 1 </li><li> Menü 2 </li><li> Menü 3 </li></ul>, <li> Menü 1 </li>, <li> Menü 2 </li>, <li> Menü 3 </li>]) !!!!!!!!!!!!! NOT: findChildren metodu artık kullanılmıyor(deprecated) onun yerine find_all metodu kullanılıyor. Fakat findChildren metodunu kullanmaya çalışırsanız sistem find_all metodunu kendi içerisinde çalıştıracaktır.\nresult = soup.div.find_all()\n# find_next_sibling fonksiyonu ile ilgili etiketin bulunduğu kademede bir sonraki etiketi bulur. Kardeş etiketi de diyebiliriz.\nresult = soup.div.find_next_sibling()\nresult = soup.div.find_next_sibling().find_next_sibling()",
+        "detail": "_beautifulsoup",
+        "documentation": {}
+    },
+    {
+        "label": "result",
+        "kind": 5,
+        "importPath": "_beautifulsoup",
+        "description": "_beautifulsoup",
+        "peekOfCode": "result = soup.find_all(\"h2\")[0].string\nresult = soup.find_all(\"h2\")[1].string\n# Bu şekilde iç içe de kullanılabilir.\nresult = soup.find_all(\"div\")[1].ul.find_all(\"li\")[2].string\n# findChildren fonksiyonu ile bütün alt etiketler listelenir. Dıştan içe doğru. ([<h2> Programlama </h2>, <ul> <li> Menü 1 </li><li> Menü 2 </li><li> Menü 3 </li></ul>, <li> Menü 1 </li>, <li> Menü 2 </li>, <li> Menü 3 </li>]) !!!!!!!!!!!!! NOT: findChildren metodu artık kullanılmıyor(deprecated) onun yerine find_all metodu kullanılıyor. Fakat findChildren metodunu kullanmaya çalışırsanız sistem find_all metodunu kendi içerisinde çalıştıracaktır.\nresult = soup.div.find_all()\n# find_next_sibling fonksiyonu ile ilgili etiketin bulunduğu kademede bir sonraki etiketi bulur. Kardeş etiketi de diyebiliriz.\nresult = soup.div.find_next_sibling()\nresult = soup.div.find_next_sibling().find_next_sibling()\n# find_previous_sibling metodu ile de bir önceki kardeş etikete geçiş sağlarız.",
+        "detail": "_beautifulsoup",
+        "documentation": {}
+    },
+    {
+        "label": "result",
+        "kind": 5,
+        "importPath": "_beautifulsoup",
+        "description": "_beautifulsoup",
+        "peekOfCode": "result = soup.find_all(\"h2\")[1].string\n# Bu şekilde iç içe de kullanılabilir.\nresult = soup.find_all(\"div\")[1].ul.find_all(\"li\")[2].string\n# findChildren fonksiyonu ile bütün alt etiketler listelenir. Dıştan içe doğru. ([<h2> Programlama </h2>, <ul> <li> Menü 1 </li><li> Menü 2 </li><li> Menü 3 </li></ul>, <li> Menü 1 </li>, <li> Menü 2 </li>, <li> Menü 3 </li>]) !!!!!!!!!!!!! NOT: findChildren metodu artık kullanılmıyor(deprecated) onun yerine find_all metodu kullanılıyor. Fakat findChildren metodunu kullanmaya çalışırsanız sistem find_all metodunu kendi içerisinde çalıştıracaktır.\nresult = soup.div.find_all()\n# find_next_sibling fonksiyonu ile ilgili etiketin bulunduğu kademede bir sonraki etiketi bulur. Kardeş etiketi de diyebiliriz.\nresult = soup.div.find_next_sibling()\nresult = soup.div.find_next_sibling().find_next_sibling()\n# find_previous_sibling metodu ile de bir önceki kardeş etikete geçiş sağlarız.\nresult = soup.div.find_next_sibling().find_next_sibling().find_previous_sibling()",
+        "detail": "_beautifulsoup",
+        "documentation": {}
+    },
+    {
+        "label": "result",
+        "kind": 5,
+        "importPath": "_beautifulsoup",
+        "description": "_beautifulsoup",
+        "peekOfCode": "result = soup.find_all(\"div\")[1].ul.find_all(\"li\")[2].string\n# findChildren fonksiyonu ile bütün alt etiketler listelenir. Dıştan içe doğru. ([<h2> Programlama </h2>, <ul> <li> Menü 1 </li><li> Menü 2 </li><li> Menü 3 </li></ul>, <li> Menü 1 </li>, <li> Menü 2 </li>, <li> Menü 3 </li>]) !!!!!!!!!!!!! NOT: findChildren metodu artık kullanılmıyor(deprecated) onun yerine find_all metodu kullanılıyor. Fakat findChildren metodunu kullanmaya çalışırsanız sistem find_all metodunu kendi içerisinde çalıştıracaktır.\nresult = soup.div.find_all()\n# find_next_sibling fonksiyonu ile ilgili etiketin bulunduğu kademede bir sonraki etiketi bulur. Kardeş etiketi de diyebiliriz.\nresult = soup.div.find_next_sibling()\nresult = soup.div.find_next_sibling().find_next_sibling()\n# find_previous_sibling metodu ile de bir önceki kardeş etikete geçiş sağlarız.\nresult = soup.div.find_next_sibling().find_next_sibling().find_previous_sibling()\n# Aşağıda find_all metodu ile dokümandaki tüm link etiketlerini (a) bulduk ve for döngüsü ile her birine tek tek ulaştık.\nresult = soup.find_all(\"a\")",
+        "detail": "_beautifulsoup",
+        "documentation": {}
+    },
+    {
+        "label": "result",
+        "kind": 5,
+        "importPath": "_beautifulsoup",
+        "description": "_beautifulsoup",
+        "peekOfCode": "result = soup.div.find_all()\n# find_next_sibling fonksiyonu ile ilgili etiketin bulunduğu kademede bir sonraki etiketi bulur. Kardeş etiketi de diyebiliriz.\nresult = soup.div.find_next_sibling()\nresult = soup.div.find_next_sibling().find_next_sibling()\n# find_previous_sibling metodu ile de bir önceki kardeş etikete geçiş sağlarız.\nresult = soup.div.find_next_sibling().find_next_sibling().find_previous_sibling()\n# Aşağıda find_all metodu ile dokümandaki tüm link etiketlerini (a) bulduk ve for döngüsü ile her birine tek tek ulaştık.\nresult = soup.find_all(\"a\")\nprint(result)\nfor link in result:",
+        "detail": "_beautifulsoup",
+        "documentation": {}
+    },
+    {
+        "label": "result",
+        "kind": 5,
+        "importPath": "_beautifulsoup",
+        "description": "_beautifulsoup",
+        "peekOfCode": "result = soup.div.find_next_sibling()\nresult = soup.div.find_next_sibling().find_next_sibling()\n# find_previous_sibling metodu ile de bir önceki kardeş etikete geçiş sağlarız.\nresult = soup.div.find_next_sibling().find_next_sibling().find_previous_sibling()\n# Aşağıda find_all metodu ile dokümandaki tüm link etiketlerini (a) bulduk ve for döngüsü ile her birine tek tek ulaştık.\nresult = soup.find_all(\"a\")\nprint(result)\nfor link in result:\n    # Ulaşılan etiketler içerisindeki attiribute'lere ulaşmak için get fonksiyonu ile hangi attiribute'e ulaşmak istiyorsak o attiribute'u belirterek ilgili attiribute değerlerine ulaşabiliriz.\n    print(link.get('href'))",
+        "detail": "_beautifulsoup",
+        "documentation": {}
+    },
+    {
+        "label": "result",
+        "kind": 5,
+        "importPath": "_beautifulsoup",
+        "description": "_beautifulsoup",
+        "peekOfCode": "result = soup.div.find_next_sibling().find_next_sibling()\n# find_previous_sibling metodu ile de bir önceki kardeş etikete geçiş sağlarız.\nresult = soup.div.find_next_sibling().find_next_sibling().find_previous_sibling()\n# Aşağıda find_all metodu ile dokümandaki tüm link etiketlerini (a) bulduk ve for döngüsü ile her birine tek tek ulaştık.\nresult = soup.find_all(\"a\")\nprint(result)\nfor link in result:\n    # Ulaşılan etiketler içerisindeki attiribute'lere ulaşmak için get fonksiyonu ile hangi attiribute'e ulaşmak istiyorsak o attiribute'u belirterek ilgili attiribute değerlerine ulaşabiliriz.\n    print(link.get('href'))\n# İlgili modülün başka özelliklerini merak ediyorsanız https://www.crummy.com/software/BeautifulSoup/bs4/doc/ sayfası üzerinden ulaşabilirsiniz.",
+        "detail": "_beautifulsoup",
+        "documentation": {}
+    },
+    {
+        "label": "result",
+        "kind": 5,
+        "importPath": "_beautifulsoup",
+        "description": "_beautifulsoup",
+        "peekOfCode": "result = soup.div.find_next_sibling().find_next_sibling().find_previous_sibling()\n# Aşağıda find_all metodu ile dokümandaki tüm link etiketlerini (a) bulduk ve for döngüsü ile her birine tek tek ulaştık.\nresult = soup.find_all(\"a\")\nprint(result)\nfor link in result:\n    # Ulaşılan etiketler içerisindeki attiribute'lere ulaşmak için get fonksiyonu ile hangi attiribute'e ulaşmak istiyorsak o attiribute'u belirterek ilgili attiribute değerlerine ulaşabiliriz.\n    print(link.get('href'))\n# İlgili modülün başka özelliklerini merak ediyorsanız https://www.crummy.com/software/BeautifulSoup/bs4/doc/ sayfası üzerinden ulaşabilirsiniz.",
+        "detail": "_beautifulsoup",
+        "documentation": {}
+    },
+    {
+        "label": "result",
+        "kind": 5,
+        "importPath": "_beautifulsoup",
+        "description": "_beautifulsoup",
+        "peekOfCode": "result = soup.find_all(\"a\")\nprint(result)\nfor link in result:\n    # Ulaşılan etiketler içerisindeki attiribute'lere ulaşmak için get fonksiyonu ile hangi attiribute'e ulaşmak istiyorsak o attiribute'u belirterek ilgili attiribute değerlerine ulaşabiliriz.\n    print(link.get('href'))\n# İlgili modülün başka özelliklerini merak ediyorsanız https://www.crummy.com/software/BeautifulSoup/bs4/doc/ sayfası üzerinden ulaşabilirsiniz.",
+        "detail": "_beautifulsoup",
         "documentation": {}
     },
     {
